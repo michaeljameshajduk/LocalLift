@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-trust-blue: #1A5AD7;
+  --color-trust-blue-dark: #1345A7;
+  --color-accent-green: #2ECC71;
+  --color-accent-green-dark: #27AE60;
+}
